@@ -1,0 +1,150 @@
+################################################################################
+#                   OPENCART AUTOMATION TEST ERROR REPORT                      #
+#                   Generated: 2025-11-22 23:17:50                          #
+################################################################################
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:12
+TEST NAME: testUserLoggedIn
+PAGE NAME: AccountPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.AccountPage.isUserLoggedIn()" because "this.accountPage" is null
+SCREENSHOT: screenshots/FAILED_testUserLoggedIn_20251122_231811.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:12
+TEST NAME: testLogoutFunctionality
+PAGE NAME: AccountPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.AccountPage.logout()" because "this.accountPage" is null
+SCREENSHOT: screenshots/FAILED_testLogoutFunctionality_20251122_231811.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:12
+TEST NAME: testAccountPageLoads
+PAGE NAME: AccountPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.AccountPage.isPageLoaded()" because "this.accountPage" is null
+SCREENSHOT: screenshots/FAILED_testAccountPageLoads_20251122_231811.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:14
+TEST NAME: testCartPageLoads
+PAGE NAME: CartPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CartPage.isPageLoaded()" because "this.cartPage" is null
+SCREENSHOT: screenshots/FAILED_testCartPageLoads_20251122_231813.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:15
+TEST NAME: testProductDisplayedInCart
+PAGE NAME: CartPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CartPage.isCartEmpty()" because "this.cartPage" is null
+SCREENSHOT: screenshots/FAILED_testProductDisplayedInCart_20251122_231813.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:15
+TEST NAME: testRemoveItemFromCart
+PAGE NAME: CartPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CartPage.isCartEmpty()" because "this.cartPage" is null
+SCREENSHOT: screenshots/FAILED_testRemoveItemFromCart_20251122_231814.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:17
+TEST NAME: testCategoryPageLoads
+PAGE NAME: CategoryPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CategoryPage.isPageLoaded()" because "this.categoryPage" is null
+SCREENSHOT: screenshots/FAILED_testCategoryPageLoads_20251122_231816.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:17
+TEST NAME: testProductsDisplayedInCategory
+PAGE NAME: CategoryPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CategoryPage.areProductsDisplayed()" because "this.categoryPage" is null
+SCREENSHOT: screenshots/FAILED_testProductsDisplayedInCategory_20251122_231817.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:18
+TEST NAME: testProductClickNavigation
+PAGE NAME: CategoryPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CategoryPage.areProductsDisplayed()" because "this.categoryPage" is null
+SCREENSHOT: screenshots/FAILED_testProductClickNavigation_20251122_231817.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:19
+TEST NAME: testSelectGuestCheckout
+PAGE NAME: CheckoutPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CheckoutPage.selectGuestCheckout()" because "this.checkoutPage" is null
+SCREENSHOT: screenshots/FAILED_testSelectGuestCheckout_20251122_231819.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:18:20
+TEST NAME: testCheckoutPageLoads
+PAGE NAME: CheckoutPageTest
+ERROR TYPE: NullPointerException
+EXPECTED: No exception
+ACTUAL: Cannot invoke "org.opencart.pages.CheckoutPage.isPageLoaded()" because "this.checkoutPage" is null
+SCREENSHOT: screenshots/FAILED_testCheckoutPageLoads_20251122_231819.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:19:03
+TEST NAME: testHomePageUIElements
+PAGE NAME: HomePageTest
+ERROR TYPE: AssertionError
+EXPECTED: No exception
+ACTUAL: Logo is not displayed expected [true] but found [false]
+SCREENSHOT: screenshots/FAILED_testHomePageUIElements_20251122_231842.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:19:03
+TEST NAME: testHomePageLoads
+PAGE NAME: HomePageTest
+ERROR TYPE: AssertionError
+EXPECTED: No exception
+ACTUAL: Home page did not load successfully expected [true] but found [false]
+SCREENSHOT: screenshots/FAILED_testHomePageLoads_20251122_231852.png
+================================================================================
+
+================================================================================
+TIMESTAMP: 2025-11-22 23:19:03
+TEST NAME: testSearchFunctionalityWithValidProduct
+PAGE NAME: HomePageTest
+ERROR TYPE: TimeoutException
+EXPECTED: No exception
+ACTUAL: Expected condition failed: waiting for visibility of element located by By.name: search (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Office\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54035}, goog:processID: 21628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54035/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 68fe673b0ec53181349d40c442c90bb1
+SCREENSHOT: screenshots/FAILED_testSearchFunctionalityWithValidProduct_20251122_231902.png
+================================================================================
+

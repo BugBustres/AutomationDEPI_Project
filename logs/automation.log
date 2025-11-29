@@ -1,0 +1,240 @@
+2025-11-22 23:17:50 [main] INFO  org.opencart.base.BaseTest - ========== STARTING TEST SUITE EXECUTION ==========
+2025-11-22 23:17:50 [main] INFO  org.opencart.base.BaseTest - Initializing chrome driver
+2025-11-22 23:18:08 [main] INFO  org.opencart.base.BaseTest - WebDriver initialized successfully
+2025-11-22 23:18:08 [main] INFO  org.opencart.base.BaseTest - Base URL loaded: https://demo.opencart.com/
+2025-11-22 23:18:08 [main] INFO  org.opencart.base.BaseTest - Browser window maximized
+2025-11-22 23:18:08 [main] INFO  org.opencart.base.BaseTest - Test suite setup completed successfully
+2025-11-22 23:18:08 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.AccountPageTest - #################### STARTING TEST: testUserLoggedIn ####################
+2025-11-22 23:18:08 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.AccountPageTest - #################### STARTING TEST: testAccountPageLoads ####################
+2025-11-22 23:18:08 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.AccountPageTest - #################### STARTING TEST: testLogoutFunctionality ####################
+2025-11-22 23:18:10 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.AccountPageTest - Navigated to home page
+2025-11-22 23:18:11 [TestNG-test=Smoke Tests-2] ERROR org.opencart.tests.pages.AccountPageTest - TEST FAILED: testUserLoggedIn
+2025-11-22 23:18:11 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.AccountPageTest - Navigated to home page
+2025-11-22 23:18:11 [TestNG-test=Smoke Tests-3] ERROR org.opencart.tests.pages.AccountPageTest - TEST FAILED: testLogoutFunctionality
+2025-11-22 23:18:11 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.AccountPageTest - Navigated to home page
+2025-11-22 23:18:11 [TestNG-test=Smoke Tests-1] ERROR org.opencart.tests.pages.AccountPageTest - TEST FAILED: testAccountPageLoads
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testUserLoggedIn_20251122_231811.png
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testUserLoggedIn
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.AccountPageTest - #################### COMPLETED TEST: testUserLoggedIn ####################
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testLogoutFunctionality_20251122_231811.png
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testLogoutFunctionality
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.AccountPageTest - #################### COMPLETED TEST: testLogoutFunctionality ####################
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testAccountPageLoads_20251122_231811.png
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testAccountPageLoads
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.AccountPageTest - #################### COMPLETED TEST: testAccountPageLoads ####################
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CartPageTest - #################### STARTING TEST: testCartPageLoads ####################
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CartPageTest - #################### STARTING TEST: testRemoveItemFromCart ####################
+2025-11-22 23:18:12 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CartPageTest - #################### STARTING TEST: testProductDisplayedInCart ####################
+2025-11-22 23:18:13 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CartPageTest - Navigated to home page
+2025-11-22 23:18:13 [TestNG-test=Smoke Tests-2] ERROR org.opencart.tests.pages.CartPageTest - TEST FAILED: testCartPageLoads
+2025-11-22 23:18:13 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CartPageTest - Navigated to home page
+2025-11-22 23:18:13 [TestNG-test=Smoke Tests-1] ERROR org.opencart.tests.pages.CartPageTest - TEST FAILED: testProductDisplayedInCart
+2025-11-22 23:18:14 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CartPageTest - Navigated to home page
+2025-11-22 23:18:14 [TestNG-test=Smoke Tests-3] ERROR org.opencart.tests.pages.CartPageTest - TEST FAILED: testRemoveItemFromCart
+2025-11-22 23:18:14 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testCartPageLoads_20251122_231813.png
+2025-11-22 23:18:14 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testCartPageLoads
+2025-11-22 23:18:14 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CartPageTest - #################### COMPLETED TEST: testCartPageLoads ####################
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testProductDisplayedInCart_20251122_231813.png
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testProductDisplayedInCart
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CartPageTest - #################### COMPLETED TEST: testProductDisplayedInCart ####################
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testRemoveItemFromCart_20251122_231814.png
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testRemoveItemFromCart
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CartPageTest - #################### COMPLETED TEST: testRemoveItemFromCart ####################
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CategoryPageTest - #################### STARTING TEST: testCategoryPageLoads ####################
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CategoryPageTest - #################### STARTING TEST: testProductClickNavigation ####################
+2025-11-22 23:18:15 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CategoryPageTest - #################### STARTING TEST: testProductsDisplayedInCategory ####################
+2025-11-22 23:18:16 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CategoryPageTest - Navigated to home page
+2025-11-22 23:18:16 [TestNG-test=Smoke Tests-3] ERROR org.opencart.tests.pages.CategoryPageTest - TEST FAILED: testCategoryPageLoads
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CategoryPageTest - Navigated to home page
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-2] ERROR org.opencart.tests.pages.CategoryPageTest - TEST FAILED: testProductsDisplayedInCategory
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CategoryPageTest - Navigated to home page
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-1] ERROR org.opencart.tests.pages.CategoryPageTest - TEST FAILED: testProductClickNavigation
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testCategoryPageLoads_20251122_231816.png
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testCategoryPageLoads
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CategoryPageTest - #################### COMPLETED TEST: testCategoryPageLoads ####################
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testProductsDisplayedInCategory_20251122_231817.png
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testProductsDisplayedInCategory
+2025-11-22 23:18:17 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.CategoryPageTest - #################### COMPLETED TEST: testProductsDisplayedInCategory ####################
+2025-11-22 23:18:18 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testProductClickNavigation_20251122_231817.png
+2025-11-22 23:18:18 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testProductClickNavigation
+2025-11-22 23:18:18 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CategoryPageTest - #################### COMPLETED TEST: testProductClickNavigation ####################
+2025-11-22 23:18:18 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CheckoutPageTest - #################### STARTING TEST: testSelectGuestCheckout ####################
+2025-11-22 23:18:18 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CheckoutPageTest - #################### STARTING TEST: testCheckoutPageLoads ####################
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CheckoutPageTest - Navigated to home page
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-3] ERROR org.opencart.tests.pages.CheckoutPageTest - TEST FAILED: testSelectGuestCheckout
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CheckoutPageTest - Navigated to home page
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-1] ERROR org.opencart.tests.pages.CheckoutPageTest - TEST FAILED: testCheckoutPageLoads
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testSelectGuestCheckout_20251122_231819.png
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testSelectGuestCheckout
+2025-11-22 23:18:19 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.CheckoutPageTest - #################### COMPLETED TEST: testSelectGuestCheckout ####################
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testCheckoutPageLoads_20251122_231819.png
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testCheckoutPageLoads
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.CheckoutPageTest - #################### COMPLETED TEST: testCheckoutPageLoads ####################
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.HomePageTest - #################### STARTING TEST: testHomePageLoads ####################
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.HomePageTest - #################### STARTING TEST: testSearchFunctionalityWithValidProduct ####################
+2025-11-22 23:18:20 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.HomePageTest - #################### STARTING TEST: testHomePageUIElements ####################
+2025-11-22 23:18:21 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.HomePageTest - Navigated to home page
+2025-11-22 23:18:22 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.HomePageTest - Navigated to home page
+2025-11-22 23:18:22 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.HomePageTest - Navigated to home page
+2025-11-22 23:18:42 [TestNG-test=Smoke Tests-2] ERROR org.opencart.pages.HomePage - Element not found: By.cssSelector: #logo a
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#logo a"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [68fe673b0ec53181349d40c442c90bb1, findElement {using=css selector, value=#logo a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Office\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54035}, goog:processID: 21628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54035/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 68fe673b0ec53181349d40c442c90bb1
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:523) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:360) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:354) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.opencart.base.BasePage.find(BasePage.java:55) [classes/:?]
+	at org.opencart.base.BasePage.isDisplayed(BasePage.java:158) [classes/:?]
+	at org.opencart.pages.HomePage.isLogoDisplayed(HomePage.java:231) [classes/:?]
+	at org.opencart.tests.pages.HomePageTest.testHomePageUIElements(HomePageTest.java:38) [test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+2025-11-22 23:18:42 [TestNG-test=Smoke Tests-2] ERROR org.opencart.tests.pages.HomePageTest - TEST FAILED: testHomePageUIElements
+2025-11-22 23:18:52 [TestNG-test=Smoke Tests-1] ERROR org.opencart.pages.HomePage - Element not found: By.cssSelector: #logo a
+org.openqa.selenium.NoSuchElementException: no such element: Unable to locate element: {"method":"css selector","selector":"#logo a"}
+  (Session info: chrome=142.0.7444.176)
+For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#no-such-element-exception
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Command: [68fe673b0ec53181349d40c442c90bb1, findElement {using=css selector, value=#logo a}]
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Office\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54035}, goog:processID: 21628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54035/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 68fe673b0ec53181349d40c442c90bb1
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingConstructorAccessorImpl.newInstance(DelegatingConstructorAccessorImpl.java:45) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstanceWithCaller(Constructor.java:500) ~[?:?]
+	at java.base/java.lang.reflect.Constructor.newInstance(Constructor.java:481) ~[?:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.createException(W3CHttpResponseCodec.java:200) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:133) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.codec.w3c.W3CHttpResponseCodec.decode(W3CHttpResponseCodec.java:52) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.HttpCommandExecutor.execute(HttpCommandExecutor.java:191) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.invokeExecute(DriverCommandExecutor.java:200) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.service.DriverCommandExecutor.execute(DriverCommandExecutor.java:175) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.execute(RemoteWebDriver.java:523) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation$ElementFinder$2.findElement(ElementLocation.java:165) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.ElementLocation.findElement(ElementLocation.java:59) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:360) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.openqa.selenium.remote.RemoteWebDriver.findElement(RemoteWebDriver.java:354) ~[selenium-remote-driver-4.16.1.jar:?]
+	at org.opencart.base.BasePage.find(BasePage.java:55) [classes/:?]
+	at org.opencart.base.BasePage.isDisplayed(BasePage.java:158) [classes/:?]
+	at org.opencart.pages.HomePage.isPageLoaded(HomePage.java:223) [classes/:?]
+	at org.opencart.tests.pages.HomePageTest.testHomePageLoads(HomePageTest.java:28) [test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+2025-11-22 23:18:52 [TestNG-test=Smoke Tests-1] ERROR org.opencart.tests.pages.HomePageTest - TEST FAILED: testHomePageLoads
+2025-11-22 23:19:02 [TestNG-test=Smoke Tests-3] ERROR org.opencart.pages.HomePage - Element not visible within timeout: By.name: search
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: search (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Office\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54035}, goog:processID: 21628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54035/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 68fe673b0ec53181349d40c442c90bb1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.16.1.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229) ~[selenium-support-4.16.1.jar:?]
+	at org.opencart.base.BasePage.waitForVisibility(BasePage.java:199) [classes/:?]
+	at org.opencart.base.BasePage.set(BasePage.java:108) [classes/:?]
+	at org.opencart.pages.HomePage.searchProduct(HomePage.java:67) [classes/:?]
+	at org.opencart.tests.pages.HomePageTest.testSearchFunctionalityWithValidProduct(HomePageTest.java:51) [test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+2025-11-22 23:19:02 [TestNG-test=Smoke Tests-3] ERROR org.opencart.pages.HomePage - Failed to enter text in element: By.name: search
+org.openqa.selenium.TimeoutException: Expected condition failed: waiting for visibility of element located by By.name: search (tried for 20 second(s) with 500 milliseconds interval)
+Build info: version: '4.16.1', revision: '9b4c83354e'
+System info: os.name: 'Windows 10', os.arch: 'amd64', os.version: '10.0', java.version: '17.0.17'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.176, chrome: {chromedriverVersion: 142.0.7444.175 (302067f14a4..., userDataDir: C:\Users\Office\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:54035}, goog:processID: 21628, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:54035/devtoo..., se:cdpVersion: 142.0.7444.176, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: 68fe673b0ec53181349d40c442c90bb1
+	at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84) ~[selenium-support-4.16.1.jar:?]
+	at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:229) ~[selenium-support-4.16.1.jar:?]
+	at org.opencart.base.BasePage.waitForVisibility(BasePage.java:199) ~[classes/:?]
+	at org.opencart.base.BasePage.set(BasePage.java:108) [classes/:?]
+	at org.opencart.pages.HomePage.searchProduct(HomePage.java:67) [classes/:?]
+	at org.opencart.tests.pages.HomePageTest.testSearchFunctionalityWithValidProduct(HomePageTest.java:51) [test-classes/:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[?:?]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[?:?]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[?:?]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569) ~[?:?]
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:139) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:664) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:227) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:50) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:957) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:200) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:148) [testng-7.8.0.jar:7.8.0]
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:128) [testng-7.8.0.jar:7.8.0]
+	at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1136) [?:?]
+	at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:635) [?:?]
+	at java.base/java.lang.Thread.run(Thread.java:840) [?:?]
+2025-11-22 23:19:02 [TestNG-test=Smoke Tests-3] ERROR org.opencart.tests.pages.HomePageTest - TEST FAILED: testSearchFunctionalityWithValidProduct
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testHomePageUIElements_20251122_231842.png
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-2] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testHomePageUIElements
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.HomePageTest - #################### COMPLETED TEST: testHomePageUIElements ####################
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.HomePageTest - #################### STARTING TEST: testNavigationToLoginPage ####################
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testHomePageLoads_20251122_231852.png
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-1] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testHomePageLoads
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.HomePageTest - #################### COMPLETED TEST: testHomePageLoads ####################
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.HomePageTest - #################### STARTING TEST: testNavigationToRegisterPage ####################
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ScreenshotUtil - Screenshot captured: screenshots/FAILED_testSearchFunctionalityWithValidProduct_20251122_231902.png
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-3] INFO  org.opencart.utils.ErrorReporter - Error logged to report: testSearchFunctionalityWithValidProduct
+2025-11-22 23:19:03 [TestNG-test=Smoke Tests-3] INFO  org.opencart.tests.pages.HomePageTest - #################### COMPLETED TEST: testSearchFunctionalityWithValidProduct ####################
+2025-11-22 23:19:05 [TestNG-test=Smoke Tests-1] INFO  org.opencart.tests.pages.HomePageTest - Navigated to home page
+2025-11-22 23:19:05 [TestNG-test=Smoke Tests-2] INFO  org.opencart.tests.pages.HomePageTest - Navigated to home page
